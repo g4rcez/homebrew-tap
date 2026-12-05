@@ -1,12 +1,12 @@
 # Installs only the notarized Writeme CLI: brew install g4rcez/tap/writeme-cli
-# The cask (brew install --cask g4rcez/tap/writeme) installs the app with the same CLI: install one of the two.
+# The cask (brew install --cask g4rcez/tap/writeme) installs the app and depends on this formula.
 # scripts/release-macos.sh of g4rcez/writeme-editor writes this file from scripts/homebrew/writeme-cli.rb.in.
 class WritemeCli < Formula
   desc "Open notes and query Writeme from the command-line"
   homepage "https://writeme.dev/"
-  url "https://github.com/g4rcez/writeme-editor/releases/download/v2.15.0/writeme-darwin-arm64"
-  version "2.15.0"
-  sha256 "9c8b51b74d9e24b77b78e0c525c5ef2b18f3981ec56aa63763b615320e998b83"
+  url "https://github.com/g4rcez/writeme-editor/releases/download/v2.15.1/writeme-darwin-arm64"
+  version "2.15.1"
+  sha256 "50144ceee4c673b70d55d348400c0f392a3567553de254ac94881058d12a95f1"
   license "MIT"
 
   depends_on arch: :arm64

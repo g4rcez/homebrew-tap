@@ -1,9 +1,9 @@
 # Installs the notarized Writeme app and its CLI: brew install --cask g4rcez/tap/writeme
-# The formula writeme-cli installs the same CLI alone: install one of the two, both put bin/writeme.
+# The CLI comes from the formula writeme-cli, because the app does not carry it.
 # scripts/release-macos.sh of g4rcez/writeme-editor writes this file from scripts/homebrew/writeme.cask.rb.in.
 cask "writeme" do
-  version "2.15.0"
-  sha256 "20719767ec4186d0f0bd83477961f8c8558eb3282514f9397672378ba63146c7"
+  version "2.15.1"
+  sha256 "15e74826656728f6648d84fb46d2d0b6517876a6f4724c96c4a460bb6aaef753"
 
   url "https://github.com/g4rcez/writeme-editor/releases/download/v#{version}/writeme-#{version}-arm64.dmg"
   name "Writeme"
@@ -13,10 +13,9 @@ cask "writeme" do
   depends_on arch: :arm64
   depends_on macos: :ventura
 
+  depends_on formula: "g4rcez/tap/writeme-cli"
+
   app "writeme.app"
-  # The CLI inside the app, signed and notarized with it, so the two always have the same version.
-  binary "#{appdir}/writeme.app/Contents/Resources/app.asar.unpacked/packages/cli/dist/writeme"
-  binary "#{appdir}/writeme.app/Contents/Resources/app.asar.unpacked/packages/cli/dist/math-cli"
 
   zap trash: [
     "~/Library/Application Support/writeme",
