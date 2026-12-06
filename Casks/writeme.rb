@@ -2,8 +2,8 @@
 # The CLI comes from the formula writeme-cli, because the app does not carry it.
 # scripts/release-macos.sh of g4rcez/writeme-editor writes this file from scripts/homebrew/writeme.cask.rb.in.
 cask "writeme" do
-  version "2.15.1"
-  sha256 "15e74826656728f6648d84fb46d2d0b6517876a6f4724c96c4a460bb6aaef753"
+  version "2.15.2"
+  sha256 "170d5b2ff755fc9c6d0132c685d0443c55e8315f87a6e251d94c8fc1aa417cd1"
 
   url "https://github.com/g4rcez/writeme-editor/releases/download/v#{version}/writeme-#{version}-arm64.dmg"
   name "Writeme"
