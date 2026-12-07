@@ -4,8 +4,8 @@
 class Wm < Formula
   desc "Tiling window manager for macOS, configured in Lua"
   homepage "https://wm.garcez.dev"
-  url "https://github.com/g4rcez/wm/releases/download/v1.2.1/wm-1.2.1-macos.tar.gz"
-  sha256 "fe0681f1a3fe5ba98c9f0725ace092f9edc7f3305123b16b6ddc10a4d74facf6"
+  url "https://github.com/g4rcez/wm/releases/download/v1.2.2/wm-1.2.2-macos.tar.gz"
+  sha256 "fe33ac8b7eeae366f887ecf2db6fc7d8f097a4db25c75cec851d10ddaa5ad970"
   license "MIT"
 
   head do
@@ -68,6 +68,8 @@ class Wm < Formula
     unless build.head?
       app = prefix/"wm.app"
       system "/usr/bin/codesign", "--verify", "--deep", "--strict", app
+      # The app must be the version of the formula, with the commit of its release.
+      assert_match "wm #{version} (commit ", shell_output("#{bin}/wm --version")
       assert_match "subject.OU] = GH3F86PTMX", shell_output("/usr/bin/codesign -dr - #{app} 2>&1")
       # The sandbox of the test stops Gatekeeper, so this checks that the ticket of the notarization is stapled to the app.
       # scripts/verify-release.sh asks Gatekeeper before the release is published.
