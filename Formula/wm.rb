@@ -4,8 +4,8 @@
 class Wm < Formula
   desc "Tiling window manager for macOS, configured in Lua"
   homepage "https://wm.garcez.dev"
-  url "https://github.com/g4rcez/wm/releases/download/v1.2.0/wm-1.2.0-macos.tar.gz"
-  sha256 "ba05e272c1f7dba05b216a26266ada80993da2e55d40d6cce74a3906acecbf3d"
+  url "https://github.com/g4rcez/wm/releases/download/v1.2.1/wm-1.2.1-macos.tar.gz"
+  sha256 "fe0681f1a3fe5ba98c9f0725ace092f9edc7f3305123b16b6ddc10a4d74facf6"
   license "MIT"
 
   head do
