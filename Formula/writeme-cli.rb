@@ -4,9 +4,9 @@
 class WritemeCli < Formula
   desc "Open notes and query Writeme from the command-line"
   homepage "https://writeme.dev/"
-  url "https://github.com/g4rcez/writeme-editor/releases/download/v2.16.2/writeme-darwin-arm64"
-  version "2.16.2"
-  sha256 "7524ba895f4dd2b49c297128132fe042c14e48ef84dd05ffb539b13731f5d451"
+  url "https://github.com/g4rcez/writeme-editor/releases/download/v2.17.0/writeme-darwin-arm64"
+  version "2.17.0"
+  sha256 "c0a8d09ef2e27e864e091289688650dc1ba7f104e9740f884fdaf6c4663b6c79"
   license "MIT"
 
   depends_on arch: :arm64
